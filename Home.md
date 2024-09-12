@@ -26,3 +26,6 @@
    
 
 3. Set the default profile e.g. cmd, bash, pwsh etc  
+<pre>
+"terminal.integrated.defaultProfile.windows": "bash",
+</pre>

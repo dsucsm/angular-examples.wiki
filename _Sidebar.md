@@ -4,11 +4,11 @@ Angular Dev : _[Playground](https://angular.dev/playground)_
   
 ## Setup Commands  
 λ npm install -g @angular/cli  \# _install angular library_   
-λ ng new ng-example-01         \# _create first project_  
+λ ng new \<project name\>      \# _create first project_  
 λ cd ng-example-01  
-λ npm start         \# _build & start at port 4200_   
+λ npm start                    \# _build & start at port 4200_   
 λ cd src\app        
 λ mkdir components  
-λ ng g c \<component name\>         \# _i.e. ng generate component \<component name\>_  
+λ ng g c \<component name\>    \# _i.e. ng generate component \<component name\>_  
 
 

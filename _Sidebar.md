@@ -7,7 +7,7 @@ Angular Dev : _[Playground](https://angular.dev/playground)_
 λ ng new \<project name\>      \# _create first project_  
 λ cd ng-example-01  
 λ npm start                    \# _build & start at port 4200_   
-λ npm serve                    \# _or run at port 4200_  
+λ npm serve                    \# _or run at port 4200 in watch mode_  
 λ cd src\app        
 λ mkdir components  
 λ ng g c \<component name\>    \# _i.e. ng generate component \<component name\>_  

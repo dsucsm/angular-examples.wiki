@@ -13,6 +13,7 @@ Angular Dev : _[Playground](https://angular.dev/playground)_
 λ ng g c \<component name\>    \# _i.e. ng generate component \<component name\>_  
 λ ng g s \<service name\>    \# _i.e. ng generate service \<service name\>_  
 λ ng g environments    \# _to create environments_  
+λ ng g g \<gaurd name\>    \# _i.e. ng generate gaurd \<gaurd name\>_  
   
   
 ## Fake Rest APIs
